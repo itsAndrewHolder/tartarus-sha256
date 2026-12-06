@@ -48,6 +48,10 @@ Reproduce Tartarus verification:
 tartarus check . --phase verify --json
 ```
 
+## Status & Upcoming v0.4.0 Sync
+
+This standalone repository currently holds the **v0.2.0** baseline verified above. In the main [Tartarus](https://github.com/itsAndrewHolder/Tartarus) v0.4.0 branch (`m4`), `core/t_sha256` has been redone clean-room from NIST FIPS 180-4 (CP 4.0b, locked clean-room spec + similarity gate + evidence log, beating upstream `>= 1.00x`). By v0.4.0 M5 (CP 5.9–5.12a), Tier 0 slices also move to a strictly preprocessor-free C89 surface keeping **only `#include` and one whole-file include guard per header** (zero function-like macros, zero conditional directives, zero user object-like `#define` constants; C++ consumption via export-generated `.hpp`). The synced v0.4.0 standalone release lands here in M14.
+
 ## License
 
 Dual-licensed under **MIT OR Apache-2.0**, at your option — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
