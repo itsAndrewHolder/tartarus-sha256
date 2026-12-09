@@ -30,7 +30,7 @@ Status enum `t_sha256_status_t`: `T_SHA256_OK`, `T_SHA256_ERR_ARG`, `T_SHA256_ER
 ## Performance & Verification
 
 Measured single-threaded on x86-64 (AMD Ryzen 7 7840U, GCC `-O2`/`-O3`, with mandatory `t_secure_zero` schedule and context wipes active on every call; full details in [`BENCH.md`](BENCH.md)):
-- **Throughput:** `395.3 MiB/s` (1 MiB, `-O2`), `394.6 MiB/s` (64 KiB, `-O2`), `370.4 MiB/s` (1 KiB, `-O2`), and `180.6 MiB/s` (64 B, `-O3`).
+- **Throughput:** `400.0 MiB/s` (1 MiB, `-O2`), `398.3 MiB/s` (64 KiB, `-O2`), `373.7 MiB/s` (1 KiB, `-O2`), and `179.8 MiB/s` (64 B, `-O2`).
 - **Conformance:** 206 FIPS 180-4 & pattern vectors (including 1,000,000 `'a'`, 9-byte chunked streaming, and 1 MiB vectors) match Python `hashlib.sha256` byte-for-byte.
 - **Tartarus Tier 0 verification:** Layer 0 SHA-256 contract lock, Layer 1 (GCC `-fanalyzer`, Clang 20, Clang-Tidy, Cppcheck MISRA C:2025, `tartarus-lint`), Layer 2 (16-bit real-mode DOS on FreeDOS QEMU), Layer 3 (32-bit big-endian SPARC LEON3 + glibc), Layer 4 (ASan/LSan/UBSan/MSan/TySan, musl, Windows LLP64, `100%` fn / `>= 85%` line coverage, cross-arch differential execution), and Layer 5 (CBMC bounded model checking, `--unwind 65`).
 

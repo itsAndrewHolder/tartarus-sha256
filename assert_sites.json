@@ -1,0 +1,1266 @@
+{
+  "schema": "assert-sites/2",
+  "image": "t_sha256",
+  "sites": {
+    "030880d6": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 323,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 2,
+      "cond_text": "t_sha256_update_sched(\u0026ctx, msg, 192U, w) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "067b9d33": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 333,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 9,
+      "cond_text": "(ctx.pending[2] == 0U) \u0026\u0026 (ctx.pending[15] == 0U)",
+      "kind": "assert"
+    },
+    "08349da7": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 248,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 5,
+      "cond_text": "bytes_eq(again, keep, T_SHA256_DIGEST_SIZE) == T_TRUE",
+      "kind": "assert"
+    },
+    "08660ca3": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 276,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 8,
+      "cond_text": "need == T_SHA256_HEX_SIZE",
+      "kind": "assert"
+    },
+    "08ef4512": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 65,
+      "column": 5,
+      "function": "main",
+      "ordinal": 17,
+      "cond_text": "t_sha256_to_hex(d, NULL, cap | 1U, \u0026need) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "0b3b1741": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 218,
+      "column": 9,
+      "function": "test_split_every_offset",
+      "ordinal": 2,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "0dd16516": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 59,
+      "column": 9,
+      "function": "main",
+      "ordinal": 13,
+      "cond_text": "t_sha256_to_hex(d, hex, cap, \u0026need) == T_SHA256_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "13c20123": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 156,
+      "column": 5,
+      "function": "expect_abc_after",
+      "ordinal": 2,
+      "cond_text": "t_sha256_update(ctx, abc, 3U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "16143673": {
+      "file": "t_sha256/bench_sha256.c",
+      "line": 14,
+      "column": 9,
+      "function": "bench_work",
+      "ordinal": 1,
+      "cond_text": "status == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "181e62d6": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 424,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 3,
+      "cond_text": "t_sha256_final(NULL, d) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "1841fe1b": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 431,
+      "column": 5,
+      "function": "sha_finish",
+      "ordinal": 1,
+      "cond_text": "i == T_SHA256_CHAIN_WORDS",
+      "kind": "assert"
+    },
+    "1c0f0572": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 343,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 15,
+      "cond_text": "t_sha256_update_sched(\u0026ctx, msg, 1U, NULL) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "20fafc39": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 335,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 10,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "21268a00": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 47,
+      "column": 5,
+      "function": "main",
+      "ordinal": 8,
+      "cond_text": "t_sha256_update(\u0026ctx, msg, cap) == T_SHA256_ERR_FINALIZED",
+      "kind": "assert"
+    },
+    "272d124a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 465,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 3,
+      "cond_text": "t_sha256_equal(a, a) == T_TRUE",
+      "kind": "assert"
+    },
+    "2737f85a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 192,
+      "column": 5,
+      "function": "test_pattern_family",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(\u0026sum) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "278a8d6a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 361,
+      "column": 5,
+      "function": "test_post_final_wipe",
+      "ordinal": 2,
+      "cond_text": "t_sha256_update(\u0026ctx, msg, 119U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "2862ffef": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 41,
+      "column": 9,
+      "function": "main",
+      "ordinal": 3,
+      "cond_text": "t_sha256_update(\u0026ctx, msg, cuts[i]) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "295d8ac3": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 264,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 1,
+      "cond_text": "t_sha256_hash((const t_u8 *)\"abc\", 3U, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "2cb3fe4a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 393,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 5,
+      "cond_text": "(ctx.total_hi == (t_u32)0x1FFFFFFFUL) \u0026\u0026 (ctx.total_lo == (t_u32)0xFFFFFFFFUL)",
+      "kind": "assert"
+    },
+    "2ccb8973": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 448,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 18,
+      "cond_text": "t_sha256_update(\u0026ctx, d, 3U) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "3025a2c7": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 392,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 4,
+      "cond_text": "t_sha256_update(\u0026ctx, chunk, 15U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "31daa071": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 135,
+      "column": 5,
+      "function": "hash_repeated",
+      "ordinal": 1,
+      "cond_text": "(step \u003e 0U) \u0026\u0026 (step \u003c= TEST_CHUNK)",
+      "kind": "assert"
+    },
+    "353eb054": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 321,
+      "column": 5,
+      "function": "sha_rounds",
+      "ordinal": 1,
+      "cond_text": "t == SHA_ROUNDS",
+      "kind": "assert"
+    },
+    "355b876a": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 42,
+      "column": 9,
+      "function": "main",
+      "ordinal": 4,
+      "cond_text": "t_sha256_update(\u0026ctx, \u0026msg[cuts[i]], FORMAL_LEN - cuts[i]) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "3700a50a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 425,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 4,
+      "cond_text": "t_sha256_hash(NULL, 5U, d) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "386e10c8": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 244,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 3,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "38f937e0": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 440,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 15,
+      "cond_text": "t_sha256_to_hex(NULL, hex, T_SHA256_HEX_SIZE, \u0026need) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "3b4b7432": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 220,
+      "column": 9,
+      "function": "test_split_every_offset",
+      "ordinal": 4,
+      "cond_text": "t_sha256_update(\u0026ctx, \u0026msg[k], TEST_SPLIT_LEN - k) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "3d44d7e0": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 434,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 11,
+      "cond_text": "t_sha256_final(\u0026ctx, NULL) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "3f273e3f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 341,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 14,
+      "cond_text": "t_sha256_hash_sched(msg, 1U, d, w) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "3fbf434f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 438,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 14,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "4096c14e": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 284,
+      "column": 9,
+      "function": "test_hex_capacity",
+      "ordinal": 13,
+      "cond_text": "hex[i] == 'x'",
+      "kind": "assert"
+    },
+    "44f86293": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 423,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 2,
+      "cond_text": "t_sha256_update(NULL, d, 3U) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "45059f3e": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 122,
+      "column": 9,
+      "function": "expect_hex",
+      "ordinal": 3,
+      "cond_text": "hex[i] == want[i]",
+      "kind": "assert"
+    },
+    "49f192ae": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 336,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 11,
+      "cond_text": "words_zero(ctx.pending) == T_TRUE",
+      "kind": "assert"
+    },
+    "49f6aa23": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 270,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 4,
+      "cond_text": "hex[0] == 'x'",
+      "kind": "assert"
+    },
+    "4e14bf5f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 460,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 1,
+      "cond_text": "t_sha256_hash((const t_u8 *)\"abc\", 3U, a) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "4faeed27": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 157,
+      "column": 5,
+      "function": "expect_abc_after",
+      "ordinal": 3,
+      "cond_text": "t_sha256_final(ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "4fe607d4": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 395,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 6,
+      "cond_text": "t_sha256_update(\u0026ctx, chunk, 1U) == T_SHA256_ERR_OVERFLOW",
+      "kind": "assert"
+    },
+    "54ef5ca1": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 339,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 13,
+      "cond_text": "words_zero(w) == T_TRUE",
+      "kind": "assert"
+    },
+    "569f6311": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 142,
+      "column": 9,
+      "function": "hash_repeated",
+      "ordinal": 3,
+      "cond_text": "t_sha256_update(\u0026ctx, chunk, take) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "586d9600": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 169,
+      "column": 5,
+      "function": "test_standard_vectors",
+      "ordinal": 3,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "59227a0b": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 264,
+      "column": 5,
+      "function": "sha_oct_hi",
+      "ordinal": 1,
+      "cond_text": "(t % SHA_ROUND_GROUP) == 0U",
+      "kind": "assert"
+    },
+    "5db5704e": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 390,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 2,
+      "cond_text": "t_sha256_update(\u0026ctx, chunk, 16U) == T_SHA256_ERR_OVERFLOW",
+      "kind": "assert"
+    },
+    "5e1bf36f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 272,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 5,
+      "cond_text": "t_sha256_to_hex(d, hex, 0U, \u0026need) == T_SHA256_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "5f917419": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 320,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "64b6421f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 467,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 5,
+      "cond_text": "t_sha256_equal(a, NULL) == T_FALSE",
+      "kind": "assert"
+    },
+    "64c43388": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 479,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 9,
+      "cond_text": "t_sha256_equal(a, b) == T_FALSE",
+      "kind": "assert"
+    },
+    "6565ceee": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 250,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 6,
+      "cond_text": "t_sha256_update(\u0026ctx, (const t_u8 *)\"abc\", 3U) == T_SHA256_ERR_FINALIZED",
+      "kind": "assert"
+    },
+    "66b9cdcb": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 224,
+      "column": 5,
+      "function": "sha_oct_lo",
+      "ordinal": 1,
+      "cond_text": "(t % SHA_ROUND_GROUP) == 0U",
+      "kind": "assert"
+    },
+    "6aa31cfe": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 48,
+      "column": 5,
+      "function": "main",
+      "ordinal": 9,
+      "cond_text": "t_sha256_update(NULL, msg, cap) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "6e9d76c5": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 201,
+      "column": 5,
+      "function": "test_pattern_family",
+      "ordinal": 4,
+      "cond_text": "a == (t_u32)(sizeof(anchors) / sizeof(anchors[0]))",
+      "kind": "assert"
+    },
+    "6f12837b": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 40,
+      "column": 9,
+      "function": "main",
+      "ordinal": 2,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "6fa6c6b6": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 176,
+      "column": 5,
+      "function": "test_standard_vectors",
+      "ordinal": 5,
+      "cond_text": "t_sha256_hash((const t_u8 *)msg_112, 112U, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "6fcd30c2": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 441,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 16,
+      "cond_text": "t_sha256_to_hex(d, NULL, 5U, \u0026need) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "75424062": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 404,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 12,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "7839c48a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 278,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 10,
+      "cond_text": "t_sha256_to_hex(d, hex, 100U, NULL) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "78fd6bbd": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 521,
+      "column": 5,
+      "function": "t_sha256_hash_sched",
+      "ordinal": 2,
+      "cond_text": "ctx.phase == SHA_PHASE_DONE",
+      "kind": "assert"
+    },
+    "79155768": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 46,
+      "column": 5,
+      "function": "main",
+      "ordinal": 7,
+      "cond_text": "t_sha256_final(\u0026ctx, e) == T_SHA256_ERR_FINALIZED",
+      "kind": "assert"
+    },
+    "79d8964d": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 119,
+      "column": 5,
+      "function": "expect_hex",
+      "ordinal": 1,
+      "cond_text": "t_sha256_to_hex(digest, hex, T_SHA256_HEX_SIZE, \u0026need) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "7abcf501": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 219,
+      "column": 9,
+      "function": "test_split_every_offset",
+      "ordinal": 3,
+      "cond_text": "t_sha256_update(\u0026ctx, msg, k) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "7b15ee34": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 422,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(NULL) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "7b4c071c": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 479,
+      "column": 9,
+      "function": "t_sha256_update_sched",
+      "ordinal": 1,
+      "cond_text": "ctx-\u003etotal_hi \u003c= SHA_TOTAL_HI_MAX",
+      "kind": "assert"
+    },
+    "7b5c1719": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 449,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 19,
+      "cond_text": "t_sha256_final(\u0026ctx, keep) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "7c5886b5": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 324,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 3,
+      "cond_text": "(words_zero(w) == T_TRUE) \u0026\u0026 (words_zero(ctx.pending) == T_TRUE)",
+      "kind": "assert"
+    },
+    "7c636201": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 155,
+      "column": 5,
+      "function": "expect_abc_after",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "7d8f748b": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 475,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 8,
+      "cond_text": "t_sha256_equal(a, b) == T_FALSE",
+      "kind": "assert"
+    },
+    "7de757fb": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 56,
+      "column": 5,
+      "function": "main",
+      "ordinal": 12,
+      "cond_text": "t_sha256_equal(d, e) == T_FALSE",
+      "kind": "assert"
+    },
+    "7f030724": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 386,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "8178fd6a": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 514,
+      "column": 5,
+      "function": "t_sha256_hash_sched",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "837074ff": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 437,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 13,
+      "cond_text": "t_sha256_update(\u0026ctx, (const t_u8 *)\"c\", 1U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "890d3324": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 430,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 8,
+      "cond_text": "t_sha256_update(\u0026ctx, (const t_u8 *)\"ab\", 2U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "8a876620": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 368,
+      "column": 5,
+      "function": "sha_blocks",
+      "ordinal": 1,
+      "cond_text": "(len - off) \u003c T_SHA256_BLOCK_SIZE",
+      "kind": "assert"
+    },
+    "8b077e1d": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 571,
+      "column": 5,
+      "function": "t_sha256_equal",
+      "ordinal": 1,
+      "cond_text": "i == T_SHA256_DIGEST_SIZE",
+      "kind": "assert"
+    },
+    "8c78b700": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 251,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 7,
+      "cond_text": "t_sha256_update(\u0026ctx, NULL, 0U) == T_SHA256_ERR_FINALIZED",
+      "kind": "assert"
+    },
+    "8db6ba3a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 362,
+      "column": 5,
+      "function": "test_post_final_wipe",
+      "ordinal": 3,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "8eced1e6": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 66,
+      "column": 5,
+      "function": "main",
+      "ordinal": 18,
+      "cond_text": "t_sha256_to_hex(d, NULL, 0U, \u0026need) == T_SHA256_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "9029c06f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 252,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 8,
+      "cond_text": "ctx_same(\u0026ctx, \u0026snap) == T_TRUE",
+      "kind": "assert"
+    },
+    "9098291a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 432,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 9,
+      "cond_text": "t_sha256_update(\u0026ctx, NULL, 5U) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "90e181cb": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 221,
+      "column": 9,
+      "function": "test_split_every_offset",
+      "ordinal": 5,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "9105ca40": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 62,
+      "column": 9,
+      "function": "main",
+      "ordinal": 15,
+      "cond_text": "hex[T_SHA256_HEX_SIZE - 1U] == '\\0'",
+      "kind": "assert"
+    },
+    "930e6f06": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 328,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 5,
+      "cond_text": "w[0] == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "9473cd14": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 469,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 6,
+      "cond_text": "t_sha256_equal(a, b) == T_FALSE",
+      "kind": "assert"
+    },
+    "967aabe1": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 273,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 6,
+      "cond_text": "(need == T_SHA256_HEX_SIZE) \u0026\u0026 (hex[0] == 'x')",
+      "kind": "assert"
+    },
+    "9a7671a0": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 199,
+      "column": 9,
+      "function": "test_pattern_family",
+      "ordinal": 3,
+      "cond_text": "t_sha256_update(\u0026sum, d, T_SHA256_DIGEST_SIZE) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "9a9e2beb": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 398,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 9,
+      "cond_text": "t_sha256_final(\u0026ctx, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "9e28c9ff": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 401,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 10,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "9ea55b21": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 168,
+      "column": 5,
+      "function": "test_standard_vectors",
+      "ordinal": 2,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "a1ff1dd4": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 426,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 5,
+      "cond_text": "t_sha256_hash(d, 3U, NULL) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "a37fa5c5": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 247,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 4,
+      "cond_text": "t_sha256_final(\u0026ctx, again) == T_SHA256_ERR_FINALIZED",
+      "kind": "assert"
+    },
+    "a3a1e4d5": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 38,
+      "column": 5,
+      "function": "main",
+      "ordinal": 1,
+      "cond_text": "t_sha256_hash(msg, FORMAL_LEN, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "a3c43ae7": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 43,
+      "column": 9,
+      "function": "main",
+      "ordinal": 5,
+      "cond_text": "t_sha256_final(\u0026ctx, e) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "a43f422c": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 403,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 11,
+      "cond_text": "t_sha256_update(\u0026ctx, chunk, 1U) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "a55dadd5": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 427,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 6,
+      "cond_text": "bytes_eq(d, keep, T_SHA256_DIGEST_SIZE) == T_TRUE",
+      "kind": "assert"
+    },
+    "a955e409": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 44,
+      "column": 9,
+      "function": "main",
+      "ordinal": 6,
+      "cond_text": "t_sha256_equal(d, e) == T_TRUE",
+      "kind": "assert"
+    },
+    "a9630f79": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 241,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "a9a88751": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 369,
+      "column": 13,
+      "function": "test_post_final_wipe",
+      "ordinal": 4,
+      "cond_text": "bytes[i] == 0U",
+      "kind": "assert"
+    },
+    "b28d6e64": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 269,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 3,
+      "cond_text": "need == T_SHA256_HEX_SIZE",
+      "kind": "assert"
+    },
+    "b2b0bcaa": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 222,
+      "column": 9,
+      "function": "test_split_every_offset",
+      "ordinal": 6,
+      "cond_text": "t_sha256_equal(d, whole) == T_TRUE",
+      "kind": "assert"
+    },
+    "b4553d94": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 145,
+      "column": 5,
+      "function": "hash_repeated",
+      "ordinal": 4,
+      "cond_text": "t_sha256_final(\u0026ctx, digest) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "b539f43c": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 360,
+      "column": 5,
+      "function": "test_post_final_wipe",
+      "ordinal": 1,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "b546f17f": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 49,
+      "column": 5,
+      "function": "main",
+      "ordinal": 10,
+      "cond_text": "t_sha256_hash(NULL, cap | 1U, d) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "b817808a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 397,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 8,
+      "cond_text": "t_sha256_update(\u0026ctx, NULL, 0U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "b86e7a6b": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 396,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 7,
+      "cond_text": "ctx_same(\u0026ctx, \u0026snap) == T_TRUE",
+      "kind": "assert"
+    },
+    "baee2b52": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 472,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 7,
+      "cond_text": "t_sha256_equal(a, b) == T_FALSE",
+      "kind": "assert"
+    },
+    "bc237da7": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 344,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 16,
+      "cond_text": "t_sha256_hash_sched(msg, 1U, d, NULL) == T_SHA256_ERR_ARG",
+      "kind": "assert"
+    },
+    "c4cffe1b": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 338,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 12,
+      "cond_text": "t_sha256_hash_sched(msg, TEST_FAMILY_MAX, d, w) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "c809c569": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 64,
+      "column": 5,
+      "function": "main",
+      "ordinal": 16,
+      "cond_text": "need == T_SHA256_HEX_SIZE",
+      "kind": "assert"
+    },
+    "c9e7f2f5": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 501,
+      "column": 9,
+      "function": "t_sha256_final",
+      "ordinal": 1,
+      "cond_text": "ctx-\u003ephase == SHA_PHASE_DONE",
+      "kind": "assert"
+    },
+    "ca856776": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 277,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 9,
+      "cond_text": "t_sha256_to_hex(d, NULL, 0U, NULL) == T_SHA256_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "cab61e5a": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 464,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 2,
+      "cond_text": "t_sha256_equal(a, b) == T_TRUE",
+      "kind": "assert"
+    },
+    "cec823b2": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 166,
+      "column": 5,
+      "function": "test_standard_vectors",
+      "ordinal": 1,
+      "cond_text": "t_sha256_hash(NULL, 0U, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "d1538965": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 391,
+      "column": 5,
+      "function": "test_overflow_limit",
+      "ordinal": 3,
+      "cond_text": "ctx_same(\u0026ctx, \u0026snap) == T_TRUE",
+      "kind": "assert"
+    },
+    "d4e40e2d": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 332,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 8,
+      "cond_text": "(ctx.pending[1] \u0026 (t_u32)0x00FFFFFFUL) == 0U",
+      "kind": "assert"
+    },
+    "d5276f70": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 173,
+      "column": 5,
+      "function": "test_standard_vectors",
+      "ordinal": 4,
+      "cond_text": "t_sha256_hash((const t_u8 *)msg_56, 56U, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "d6653875": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 282,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 12,
+      "cond_text": "hex[64] == '\\0'",
+      "kind": "assert"
+    },
+    "d718278e": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 455,
+      "column": 5,
+      "function": "t_sha256_init",
+      "ordinal": 1,
+      "cond_text": "i == T_SHA256_CHAIN_WORDS",
+      "kind": "assert"
+    },
+    "d75afa82": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 275,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 7,
+      "cond_text": "t_sha256_to_hex(d, NULL, 0U, \u0026need) == T_SHA256_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "d7c30d6f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 433,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 10,
+      "cond_text": "t_sha256_update(\u0026ctx, NULL, 0U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "d98ee833": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 194,
+      "column": 9,
+      "function": "test_pattern_family",
+      "ordinal": 2,
+      "cond_text": "t_sha256_hash(msg, n, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "da9de076": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 555,
+      "column": 5,
+      "function": "t_sha256_to_hex",
+      "ordinal": 1,
+      "cond_text": "i == T_SHA256_DIGEST_SIZE",
+      "kind": "assert"
+    },
+    "df434fc5": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 442,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 17,
+      "cond_text": "need == 7U",
+      "kind": "assert"
+    },
+    "e56315c5": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 331,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 7,
+      "cond_text": "words_zero(w) == T_TRUE",
+      "kind": "assert"
+    },
+    "e5ca262a": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 61,
+      "column": 9,
+      "function": "main",
+      "ordinal": 14,
+      "cond_text": "t_sha256_to_hex(d, hex, cap, \u0026need) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "e94049fc": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 428,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 7,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "ebc23768": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 403,
+      "column": 5,
+      "function": "sha_absorb",
+      "ordinal": 1,
+      "cond_text": "off \u003c= len",
+      "kind": "assert"
+    },
+    "ed3679b4": {
+      "file": "t_sha256/formal_t_sha256.c",
+      "line": 54,
+      "column": 5,
+      "function": "main",
+      "ordinal": 11,
+      "cond_text": "t_sha256_equal(d, e) == T_TRUE",
+      "kind": "assert"
+    },
+    "edf9c4cb": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 466,
+      "column": 5,
+      "function": "test_equal",
+      "ordinal": 4,
+      "cond_text": "t_sha256_equal(NULL, b) == T_FALSE",
+      "kind": "assert"
+    },
+    "ee162789": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 243,
+      "column": 5,
+      "function": "test_double_final",
+      "ordinal": 2,
+      "cond_text": "t_sha256_update(\u0026ctx, (const t_u8 *)\"abc\", 3U) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "f0968687": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 124,
+      "column": 5,
+      "function": "expect_hex",
+      "ordinal": 4,
+      "cond_text": "hex[T_SHA256_HEX_SIZE - 1U] == '\\0'",
+      "kind": "assert"
+    },
+    "f23a9776": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 120,
+      "column": 5,
+      "function": "expect_hex",
+      "ordinal": 2,
+      "cond_text": "need == T_SHA256_HEX_SIZE",
+      "kind": "assert"
+    },
+    "f4c9bd6d": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 139,
+      "column": 5,
+      "function": "hash_repeated",
+      "ordinal": 2,
+      "cond_text": "t_sha256_init(\u0026ctx) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "f774d49d": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 327,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 4,
+      "cond_text": "t_sha256_update_sched(\u0026ctx, msg, 10U, w) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "f99de630": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 202,
+      "column": 5,
+      "function": "test_pattern_family",
+      "ordinal": 5,
+      "cond_text": "t_sha256_final(\u0026sum, d) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "fb7e1925": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 268,
+      "column": 5,
+      "function": "test_hex_capacity",
+      "ordinal": 2,
+      "cond_text": "t_sha256_to_hex(d, hex, 64U, \u0026need) == T_SHA256_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "fc704313": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 435,
+      "column": 5,
+      "function": "test_error_table",
+      "ordinal": 12,
+      "cond_text": "ctx_same(\u0026ctx, \u0026snap) == T_TRUE",
+      "kind": "assert"
+    },
+    "fcddcc41": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 216,
+      "column": 5,
+      "function": "test_split_every_offset",
+      "ordinal": 1,
+      "cond_text": "t_sha256_hash(msg, TEST_SPLIT_LEN, whole) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "ff6b2a0c": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 330,
+      "column": 5,
+      "function": "test_schedule_wiped",
+      "ordinal": 6,
+      "cond_text": "t_sha256_update_sched(\u0026ctx, \u0026msg[10], 123U, w) == T_SHA256_OK",
+      "kind": "assert"
+    },
+    "ff6f7c5f": {
+      "file": "t_sha256/test_t_sha256.c",
+      "line": 280,
+      "column": 9,
+      "function": "test_hex_capacity",
+      "ordinal": 11,
+      "cond_text": "hex[i] == hex_abc[i]",
+      "kind": "assert"
+    }
+  }
+}
