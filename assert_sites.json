@@ -209,15 +209,6 @@
       "cond_text": "(step \u003e 0U) \u0026\u0026 (step \u003c= TEST_CHUNK)",
       "kind": "assert"
     },
-    "353eb054": {
-      "file": "t_sha256/t_sha256.c",
-      "line": 321,
-      "column": 5,
-      "function": "sha_rounds",
-      "ordinal": 1,
-      "cond_text": "t == SHA_ROUNDS",
-      "kind": "assert"
-    },
     "355b876a": {
       "file": "t_sha256/formal_t_sha256.c",
       "line": 42,
@@ -675,6 +666,15 @@
       "function": "t_sha256_equal",
       "ordinal": 1,
       "cond_text": "i == T_SHA256_DIGEST_SIZE",
+      "kind": "assert"
+    },
+    "8b61826f": {
+      "file": "t_sha256/t_sha256.c",
+      "line": 321,
+      "column": 5,
+      "function": "sha_rounds",
+      "ordinal": 1,
+      "cond_text": "t == SHA_ROUND_COUNT",
       "kind": "assert"
     },
     "8c78b700": {
