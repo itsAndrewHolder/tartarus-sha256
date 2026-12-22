@@ -1,5 +1,7 @@
 # tartarus-sha256 (`t_sha256`)
 
+> **Moved.** This code moved to [Tartarus](https://github.com/itsAndrewHolder/Tartarus), folder `core/t_sha256`. This repository gets no more updates.
+
 A freestanding, zero-allocation ISO C89 implementation of **SHA-256 (NIST FIPS 180-4)** — verified end-to-end by **[Tartarus](https://github.com/itsAndrewHolder/Tartarus)** (Tier 0 `portable`, MISRA C:2025 zero deviations).
 
 ## Features
